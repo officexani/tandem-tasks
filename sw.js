@@ -1,7 +1,7 @@
 
 const scope=self.registration.scope
-const name=scope+'-tandem-1798522724740'
-self.oninstall=e=>e.waitUntil(caches.open(name).then(c=>c.addAll(["./","./google.png","./icon.png","./index-B7GCo43Y.js","./index-B7Jp8QSi.css","./index.html","./manifest.webmanifest","./manrope-cyrillic-wght-normal-CxyjsQmI.woff2","./manrope-extra-wght-normal-3zZWPSWo.woff2","./manrope-greek-wght-normal-v5EedjdI.woff2","./manrope-latin-ext-wght-normal-pZew50i2.woff2","./manrope-latin-wght-normal-DJf-PKTH.woff2","./manrope-vietnamese-wght-normal-DbIfQeFN.woff2","./small.png"].map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting()))
+const name=scope+'-tandem-1798523208133'
+self.oninstall=e=>e.waitUntil(caches.open(name).then(c=>c.addAll(["./","./google.png","./icon.png","./index-B7Jp8QSi.css","./index-BFZYhkTL.js","./index.html","./manifest.webmanifest","./manrope-cyrillic-wght-normal-CxyjsQmI.woff2","./manrope-extra-wght-normal-3zZWPSWo.woff2","./manrope-greek-wght-normal-v5EedjdI.woff2","./manrope-latin-ext-wght-normal-pZew50i2.woff2","./manrope-latin-wght-normal-DJf-PKTH.woff2","./manrope-vietnamese-wght-normal-DbIfQeFN.woff2","./small.png"].map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting()))
 self.onactivate=e=>e.waitUntil((async()=>{
  await self.clients.claim()
  for(const key of await caches.keys()){
